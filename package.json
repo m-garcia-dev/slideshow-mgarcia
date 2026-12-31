@@ -15,11 +15,19 @@
         "start": "wp-scripts start"
     },
     "devDependencies": {
-        "@wordpress/scripts": "^28.3.0"
+        "@wordpress/scripts": "^38.0.1"
     },
     "dependencies": {
         "classnames": "^2.3.2",
         "flickity": "^2.3.0",
         "react-flickity-component": "^4.0.7"
+    },
+    "overrides": {
+        "svgo": {
+            "css-select": "^7.0.0",
+            "css-what": "^8.1.0"
+        },
+        "markdownlint-cli": "^0.50.1",
+        "katex": "^0.18.2"
     }
 }
